@@ -1,2 +1,3 @@
-# chemie-klausurtrainer
-Interaktive Klausurtrainer Chemie
+# Klausurtrainer Chemie
+
+Interaktive HTML-Klausurtrainer (Organische Reaktionswege, Stöchiometrie). Veröffentlicht über GitHub Pages.
